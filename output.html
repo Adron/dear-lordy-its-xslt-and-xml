@@ -1,0 +1,63 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd">
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="UTF-8">
+<title>Book Catalog</title>
+<style>
+          body { font-family: sans-serif; max-width: 800px; margin: 2rem auto; color: #222; }
+          h1   { border-bottom: 2px solid #444; padding-bottom: 0.4rem; }
+          .book { border: 1px solid #ccc; border-radius: 6px; padding: 1rem; margin: 1rem 0; }
+          .book.unavailable { opacity: 0.55; }
+          .title   { font-size: 1.2rem; font-weight: bold; }
+          .authors { color: #555; font-style: italic; }
+          .meta    { font-size: 0.85rem; color: #666; margin-top: 0.4rem; }
+          .badge   { display: inline-block; padding: 2px 8px; border-radius: 4px;
+                     font-size: 0.75rem; font-weight: bold; }
+          .available   { background: #d4edda; color: #155724; }
+          .unavailable { background: #f8d7da; color: #721c24; }
+        </style>
+</head>
+<body>
+<h1>Book Catalog</h1>
+<p>4 books total —
+          3 available
+        </p>
+<div class="book available">
+<div class="title">Design Patterns <span class="badge available">In Stock</span>
+</div>
+<div class="authors">Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides</div>
+<div class="meta">Software Engineering ·
+        1994 ·
+        $54.99</div>
+<p>The classic Gang of Four reference for object-oriented design patterns.</p>
+</div>
+<div class="book available">
+<div class="title">Structure and Interpretation of Computer Programs <span class="badge available">In Stock</span>
+</div>
+<div class="authors">Harold Abelson, Gerald Jay Sussman</div>
+<div class="meta">Computer Science ·
+        1996 ·
+        $65.00</div>
+<p>A foundational text on programming and computational thinking using Scheme.</p>
+</div>
+<div class="book available">
+<div class="title">The Pragmatic Programmer <span class="badge available">In Stock</span>
+</div>
+<div class="authors">Andrew Hunt, David Thomas</div>
+<div class="meta">Software Engineering ·
+        1999 ·
+        $49.95</div>
+<p>A guide to software craftsmanship and career development.</p>
+</div>
+<div class="book unavailable">
+<div class="title">Clean Code <span class="badge unavailable">Out of Stock</span>
+</div>
+<div class="authors">Robert C. Martin</div>
+<div class="meta">Software Engineering ·
+        2008 ·
+        $35.00</div>
+<p>Principles and patterns for writing readable, maintainable code.</p>
+</div>
+</body>
+</html>

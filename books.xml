@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+<catalog>
+  <book id="b1" available="true">
+    <title>The Pragmatic Programmer</title>
+    <author>Andrew Hunt</author>
+    <author>David Thomas</author>
+    <year>1999</year>
+    <price currency="USD">49.95</price>
+    <genre>Software Engineering</genre>
+    <description>A guide to software craftsmanship and career development.</description>
+  </book>
+  <book id="b2" available="false">
+    <title>Clean Code</title>
+    <author>Robert C. Martin</author>
+    <year>2008</year>
+    <price currency="USD">35.00</price>
+    <genre>Software Engineering</genre>
+    <description>Principles and patterns for writing readable, maintainable code.</description>
+  </book>
+  <book id="b3" available="true">
+    <title>Structure and Interpretation of Computer Programs</title>
+    <author>Harold Abelson</author>
+    <author>Gerald Jay Sussman</author>
+    <year>1996</year>
+    <price currency="USD">65.00</price>
+    <genre>Computer Science</genre>
+    <description>A foundational text on programming and computational thinking using Scheme.</description>
+  </book>
+  <book id="b4" available="true">
+    <title>Design Patterns</title>
+    <author>Erich Gamma</author>
+    <author>Richard Helm</author>
+    <author>Ralph Johnson</author>
+    <author>John Vlissides</author>
+    <year>1994</year>
+    <price currency="USD">54.99</price>
+    <genre>Software Engineering</genre>
+    <description>The classic Gang of Four reference for object-oriented design patterns.</description>
+  </book>
+</catalog>
